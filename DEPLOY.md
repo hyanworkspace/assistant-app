@@ -25,8 +25,8 @@ git commit -m "Initial commit: Aegis-Omega System foundation
 - Tailwind CSS dark theme setup
 - TypeScript strict mode configuration"
 
-# 4. 添加远程仓库
-git remote add origin https://github.com/hyanworkspace/assistant-app.git
+# 4. 添加远程仓库（使用 SSH）
+git remote add origin git@github.com:hyanworkspace/assistant-app.git
 
 # 5. 设置主分支并推送
 git branch -M main

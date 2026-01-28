@@ -34,10 +34,12 @@ fi
 
 # Add remote if not exists
 if ! git remote | grep -q "^origin$"; then
-    echo "🔗 Adding remote repository..."
-    git remote add origin https://github.com/hyanworkspace/assistant-app.git
+    echo "🔗 Adding remote repository (SSH)..."
+    git remote add origin git@github.com:hyanworkspace/assistant-app.git
 else
-    echo "✅ Remote already configured"
+    echo "🔄 Updating remote to use SSH..."
+    git remote set-url origin git@github.com:hyanworkspace/assistant-app.git
+    echo "✅ Remote configured"
 fi
 
 # Push to GitHub
