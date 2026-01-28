@@ -40,7 +40,7 @@
   "main": "eslint.config.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hyanworkspace/assistant-app.git"
+    "url": "git@github.com:hyanworkspace/assistant-app.git"
   },
   "keywords": [
     "personal_assistant"
