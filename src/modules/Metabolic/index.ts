@@ -1,0 +1,1 @@
+export { MetabolicDashboard } from './MetabolicDashboard';
